@@ -1,0 +1,14 @@
+path: 'C:/My File/Shaastra MLOps/Task 1/Detection.v1i.yolov8'
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 18
+names: ['aadhaar number', 'address', 'dob', 'emblem', 'father', 'father name', 'gender', 'goi symbol', 'issue date', 'logo', 'name', 'pan number', 'pancard', 'photo', 'uiai icon', 'uiai symbol', 'vid', 'yob']
+
+roboflow:
+  workspace: iserveu-dvcyd
+  project: detection-eaxsi
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/iserveu-dvcyd/detection-eaxsi/dataset/1
