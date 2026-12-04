@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 9
+names: ['add', 'blood_group', 'dl_no', 'dob', 'name', 'relation_with', 'rto', 'state', 'vehicle_type']
+
+roboflow:
+  workspace: documentpii
+  project: driving-license-project-myeri
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/documentpii/driving-license-project-myeri/dataset/1
